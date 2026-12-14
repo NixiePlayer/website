@@ -172,7 +172,7 @@
       "title": "Scarica Nixie",
       "intro": "Un download per piattaforma. Poi Nixie controlla da solo gli aggiornamenti, quindi di solito questa è l’unica volta che passi di qui.",
       "button": "Scarica",
-      "macos": "Entrambe le build sono firmate e autenticate da Apple, sia l’immagine disco sia l’app al suo interno, quindi si aprono con un doppio clic, senza trucchi con il tasto destro e senza avvisi di Gatekeeper in nessuno dei due passaggi.",
+      "macos": "Entrambe le build sono firmate, sia l’immagine disco sia l’app al suo interno, quindi si aprono con un doppio clic, senza trucchi con il tasto destro. Al primo avvio di Nixie macOS ti chiede una conferma, come per ogni app scaricata fuori dall’App Store.",
       "windows": "Il programma di installazione non è firmato, perché un certificato di firma del codice è una spesa annuale che questo progetto non ha. Al primo avvio SmartScreen dirà \"Windows ha protetto il PC\": scegli Ulteriori informazioni, poi Esegui comunque. Si installa per l’utente corrente, senza richiesta di amministratore. Per accedere con Chrome serve <extension>Nixie Link</extension>.",
       "linux": "Un singolo AppImage, che non richiede libfuse2 su Ubuntu 24.04 e successivi. Rendilo eseguibile e avvialo. Si aggiorna da solo solo se avviato come AppImage, che è il modo normale di usarlo. Leggere i cookie di un browser Chromium richiede libsecret-tools e un portachiavi sbloccato; Firefox non ha bisogno di nessuno dei due.",
       "updatesLabel": "Aggiornamenti",
@@ -250,7 +250,7 @@
       },
       "warnings": {
         "q": "Il computer mi avviserà prima di aprirlo?",
-        "a": "<p>Su macOS, no. Ogni release è firmata e autenticata da Apple, sia l’immagine disco sia l’app al suo interno, quindi si apre con un doppio clic, senza trucchi con il tasto destro e senza avvisi di Gatekeeper in nessuno dei due passaggi.</p><p>Su Windows, una volta. Il programma di installazione non è firmato, perché un certificato di firma del codice è una spesa annuale che questo progetto non ha, quindi al primo avvio SmartScreen mostra \"Windows ha protetto il PC\". Scegli Ulteriori informazioni, poi Esegui comunque. L’avviso riguarda l’assenza di un certificato, non qualcosa trovato nel file. Se non l’hai scaricato dalla pagina delle release, confronta il file con quello.</p><p>Su Linux, no. Rendi eseguibile l’AppImage e avvialo.</p>"
+        "a": "<p>Su macOS ti chiede solo una conferma al primo avvio di Nixie, come per ogni app scaricata fuori dall’App Store. Ogni release è firmata, sia l’immagine disco sia l’app al suo interno, quindi si apre con un doppio clic, senza trucchi con il tasto destro.</p><p>Su Windows, una volta. Il programma di installazione non è firmato, perché un certificato di firma del codice è una spesa annuale che questo progetto non ha, quindi al primo avvio SmartScreen mostra \"Windows ha protetto il PC\". Scegli Ulteriori informazioni, poi Esegui comunque. L’avviso riguarda l’assenza di un certificato, non qualcosa trovato nel file. Se non l’hai scaricato dalla pagina delle release, confronta il file con quello.</p><p>Su Linux, no. Rendi eseguibile l’AppImage e avvialo.</p>"
       },
       "language": {
         "q": "L’app è in italiano?",

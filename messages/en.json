@@ -172,7 +172,7 @@
       "title": "Get Nixie",
       "intro": "One download per platform. Nixie checks for updates itself afterwards, so this is normally the only time you come here.",
       "button": "Download",
-      "macos": "Both builds are signed and notarized by Apple, the disk image as well as the app inside it, so each one opens on a double click with no right-click trick and no Gatekeeper warning at either step.",
+      "macos": "Both builds are signed, the disk image as well as the app inside it, so each one opens on a double click with no right-click trick. The first time you open Nixie, macOS asks you to confirm, as it does for any app downloaded outside the App Store.",
       "windows": "The installer is not signed, because a code signing certificate is an annual bill this project does not have. SmartScreen will say \"Windows protected your PC\" on first run: choose More info, then Run anyway. It installs per user, with no administrator prompt. Signing in with Chrome needs <extension>Nixie Link</extension>.",
       "linux": "A single AppImage, with no libfuse2 needed on Ubuntu 24.04 and later. Mark it executable and run it. It updates itself only when run as the AppImage, which is the ordinary way to run it. Reading a Chromium browser's cookies needs libsecret-tools and an unlocked keyring; Firefox needs neither.",
       "updatesLabel": "Updates",
@@ -250,7 +250,7 @@
       },
       "warnings": {
         "q": "Will my computer warn me before it opens?",
-        "a": "<p>On macOS, no. Every release is signed and notarized by Apple, the disk image as well as the app inside it, so it opens on a double click with no right-click trick and no Gatekeeper warning at either step.</p><p>On Windows, once. The installer is not signed, because a code signing certificate is an annual bill this project does not have, so SmartScreen shows \"Windows protected your PC\" on first run. Choose More info, then Run anyway. That warning is about the absence of a certificate, not about anything found in the file. If you did not download it from the releases page, check the file against it.</p><p>On Linux, no. Mark the AppImage executable and run it.</p>"
+        "a": "<p>On macOS, it only asks you to confirm the first time you open Nixie, as it does for any app downloaded outside the App Store. Every release is signed, the disk image as well as the app inside it, so it opens on a double click with no right-click trick.</p><p>On Windows, once. The installer is not signed, because a code signing certificate is an annual bill this project does not have, so SmartScreen shows \"Windows protected your PC\" on first run. Choose More info, then Run anyway. That warning is about the absence of a certificate, not about anything found in the file. If you did not download it from the releases page, check the file against it.</p><p>On Linux, no. Mark the AppImage executable and run it.</p>"
       },
       "language": {
         "q": "Is the app in my language?",
